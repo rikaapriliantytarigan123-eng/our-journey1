@@ -1,0 +1,195 @@
+:root{
+  --pink: #f6c7d7;
+  --deep-pink: #b08597;
+  --cream: #fff6f3;
+  --muted: #f3eaea;
+  --card-radius: 18px;
+}
+
+/* Reset kecil */
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: "Inter", "Segoe UI", system-ui, Arial, sans-serif;
+  background: linear-gradient(180deg, #8f6d87 0%, #ab7f95 100%);
+  color: #222;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* Header */
+.site-header{
+  background: linear-gradient(90deg, rgba(199, 151, 171, 0.12), rgba(246,199,215,0.08));
+  padding: 18px 0;
+  border-bottom: 1px solid rgba(0,0,0,0.04);
+}
+.brand-title{
+  margin:0;
+  font-size:20px;
+  color:var(--deep-pink);
+  font-weight:700;
+}
+.brand-sub{
+  margin:0;
+  font-size:12px;
+  color:var(--muted);
+}
+
+/* Date in header */
+.date{
+  font-size:13px;
+  color:#8b5a6b;
+}
+
+/* Main container */
+.main-content{
+  max-width:920px;
+  margin: 30px auto 80px;
+  padding: 0 16px;
+}
+
+/* HERO with background image */
+.card-bg{
+  position: relative;
+  border-radius: var(--card-radius);
+  overflow: hidden;
+  min-height: 300px;
+  display:flex;
+  align-items:center;
+  box-shadow: 0 10px 30px rgba(16,16,16,0.08);
+  background-image: url("img/pasangan1.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* overlay supaya teks terbaca */
+.card-bg::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background: linear-gradient(180deg, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0.55) 100%);
+  z-index:0;
+  pointer-events: none; /* tetap bisa klik elemen di atas overlay */
+}
+
+.hero-inner{
+  position:relative;
+  z-index:1;
+  padding:36px;
+  color: #c6a3a3;
+  max-width: 780px;
+}
+.hero-title{
+  margin:0 0 12px;
+  font-size:28px;
+  letter-spacing:0.2px;
+  color:#bc7e7e;
+}
+.hero-text{
+  margin:0;
+  color: #f7eaea;
+  line-height:1.7;
+  font-size:16px;
+}
+
+/* TIMELINE */
+.timeline-item{
+  margin: 30px 0;
+  padding: 14px;
+  background: linear-gradient(180deg, rgba(215, 209, 209, 0.9), rgba(194, 145, 145, 0.95));
+  border-radius: 30px;
+  box-shadow: 0 8px 20px rgba(30,30,30,0.04);
+  overflow: hidden;
+}
+
+/* Image wrap */
+.img-wrap{
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 18px #fff(0,0,0,0.06);
+}
+.img-wrap img{
+  width:100%;
+  height:auto;
+  display:block;
+  border-radius: 30px;
+  object-fit:cover;
+  aspect-ratio: 1;
+}
+
+/* item text */
+.item-date{
+  font-size:13px;
+  color:var(--deep-pink);
+  font-weight:600;
+}
+.item-title{
+  margin:6px 0;
+  font-size:18px;
+  color:#2b2b2b;
+}
+.item-text{
+  margin:0;
+  color:#444;
+  line-height:1.6;
+}
+
+/* Closing note */
+.closing-note{
+  color:var(--muted);
+  margin-top: 18px;
+  font-style: italic;
+}
+
+/* Footer */
+.site-footer{
+  padding:24px 0;
+  border-top:1px solid rgba(0,0,0,0.04);
+  background: transparent;
+}
+
+/* Animations: hidden state */
+.reveal-left, .reveal-right, .card-bg{
+  opacity:0;
+  transform: translateY(18px);
+  transition: all 700ms cubic-bezier(.2,.9,.2,1);
+}
+
+/* When visible (script will add .is-visible) */
+.reveal-left.is-visible{
+  opacity:1;
+  transform: translateX(0) translateY(0);
+  transition-delay:120ms;
+}
+.reveal-right.is-visible{
+  opacity:1;
+  transform: translateX(0) translateY(0);
+  transition-delay:120ms;
+}
+.card-bg.is-visible{
+  opacity:1;
+  transform: none;
+  transition: all 900ms ease;
+}
+
+/* Specific slide in directions for timeline items */
+.reveal-left{
+  transform: translateX(-30px) translateY(18px);
+}
+.reveal-left.is-visible{
+  transform: translateX(0) translateY(0);
+}
+.reveal-right{
+  transform: translateX(30px) translateY(18px);
+}
+.reveal-right.is-visible{
+  transform: translateX(0) translateY(0);
+}
+
+/* Responsive tweaks */
+@media (max-width:767px){
+  .hero-inner{ padding:24px; }
+  .hero-title{ font-size:22px; }
+  .item-title{ font-size:16px; }
+  .timeline-item{ padding:12px; }
+}

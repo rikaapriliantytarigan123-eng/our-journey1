@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Our Journey — Still Waiting for the Same Soul</title>
+
+  <!-- Bootstrap (optional, untuk grid & responsive) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Gaya kustom -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div class="brand">
+        <h1 class="brand-title">Our Journey</h1>
+        <p class="brand-sub">Still Waiting for the Same Soul</p>
+      </div>
+
+      <div class="controls d-flex align-items-center gap-3">
+        <div class="date" id="currentDate"></div>
+
+        <!-- Tombol musik -->
+        <button id="musicToggle" class="btn btn-sm btn-outline-light">Play Music</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="hero card-bg">
+      <div class="hero-inner">
+        <h2 class="hero-title">Maybe in Another Lifetime</h2>
+        <p class="hero-text">
+          <P>Tentangmu dan Aku yang tak pernah akan jadi KITA</P>
+          Ada rasa yang nggak pernah benar-benar pergi, meskipun waktu udah lama lewat.
+          Cinta ini kayak masih nyangkut di antara doa dan kenyataan.
+          Udah coba buat berhenti, udah belajar nerima kalau dia sekarang bahagia sama orang lain,
+          tapi hati ini tetap nggak bisa bohong. Tiap malam masih inget suaranya, tiap lihat senyum
+          yang mirip dikit aja langsung keinget lagi, kayak luka yang udah sembuh tapi masih nyisa bekasnya.
+          Bukan karena nggak bisa cari yang baru, tapi karena cuma dia yang rasanya kayak rumah
+          tempat hati ini pernah pulang dengan tenang. Sekarang cuma bisa liat dari jauh, sambil berharap diam-diam… semoga suatu hari nanti, kalau semesta baik hati, rasa ini nggak sia-sia.
+        </p>
+        <P> Kisah ini berawal dari SMP NEGERI 1 NAMORAMBE 2018</P>
+      </div>
+    </section>
+
+    <section class="timeline mt-5">
+      <article class="timeline-item reveal-left">
+        <div class="row g-0 align-items-center">
+          <div class="col-md-5">
+            <div class="img-wrap">
+              <img src="img/pasangan2.jpg" alt="Momen pertama" />
+            </div>
+          </div>
+          <div class="col-md-7 ps-4">
+            <div class="item-body">
+              <time class="item-date">23 November 2023</time>
+              <h3 class="item-title">Pertemuan yang nggak direncanain</h3>
+              <p class="item-text">Hari itu yang biasa jadi luar biasa; ketawa bareng sampai lupa waktu. Mulai dari obrolan receh sampai obrolan yang malah bikin hati aman. entah udah tahun keberapa rika ga pernah tau tentang abang lagi. abang tau rika bener-bener terharu usaha rika waktu itu buat denger dan tau kabar abang terkabul bahkan tuhan kasih kejutan lebih dengan kita bisa video call gini im so happy for this momen</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="timeline-item reveal-right">
+        <div class="row g-0 align-items-center">
+          <div class="col-md-7 pe-4 order-md-1 order-2">
+            <div class="item-body">
+              <time class="item-date">29 agustus 2023 & 24 juli 2022</time>
+              <h3 class="item-title">Satu Notifikasi penyemangat kehidupan</h3>
+              <p class="item-text">Satu Notifikasi yang membuat setiap hariku saat itu terasa ringan dan bahagia walaupun hanya tulisan "pagi rika" tapi kalau itu dirimu duluan yang menghubungi rasanya sangat indah hihi. oiya di foto kedua juga aku ingat tapi sedih karna untuk sekalian lama akhirnya aku denger lagi suara itu dan sekarang...aku lupa bagaimana sekarang terdengarnya suara itu bang..kangen banget tapi apa boleh buat yaa_-. Momen kecil yang terus diulang dalam ingatan.</p>
+            </div>
+          </div>
+          <div class="col-md-5 order-md-2 order-1">
+            <div class="img-wrap">
+              <img src="img/pasangan6.jpg"  alt="aku suka pemandangan ini" />
+              <img src="img/pasangan5.jpg"/>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="timeline-item reveal-left">
+        <div class="row g-0 align-items-center">
+          <div class="col-md-5">
+            <div class="img-wrap">
+              <img src="img/pasangan3.jpg" alt="Senja bareng" />
+            </div>
+          </div>
+          <div class="col-md-7 ps-4">
+            <div class="item-body">
+              <time class="item-date">01 Des 2022</time>
+              <h3 class="item-title">Senyum yang bikin pulang</h3>
+              <p class="item-text">Ada tatapan yang bikin semuanya hening; waktu seperti berhenti. Itu momen ketika hati tahu dia adalah rumah untuk sementara.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Akhiri timeline -->
+      <div class="text-center mt-5">
+        <p class="closing-note">Terus jalan, terus menyimpan. Walau mungkin tidak bersama, cerita ini tetap berharga.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container text-center">
+      <small>Made with ♥ — Memories Page</small>
+    </div>
+  </footer>
+
+  
+  <audio id="bgMusic" loop>
+    
+    <source src="music/ssstik.io_1761632433740.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  
+  <script src="script.js"></script>
+</body>
+</html>
